@@ -1,0 +1,60 @@
+---
+title: "Econ 396 Final Project"
+author: "Everton Bygrave Jr"
+date: "2026-06-08"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo=TRUE)
+
+library(tidyverse)
+library(lubridate)
+library(scales)
+library(readxl)
+```
+
+# Objective
+
+This project examines whether gasoline prices influence electric vehicle adoption in the United States.
+
+# Import Data
+
+```{r}
+gas <- read.csv("gas_prices.csv")
+
+ev <- read_excel("ev_sales.xlsx")
+
+head(gas)
+
+head(ev)
+```
+
+# Data Cleaning
+
+```{r}
+colnames(gas)
+
+colnames(ev)
+```
+
+# Visualization 1
+
+```{r}
+
+```
+
+# Visualization 2
+
+```{r}
+
+```
+
+````markdown
+# Analysis
+
+```{r}
+
+Reflection
+
+This project helped me practice importing data, checking variables, and preparing data for visualization. One challenge was making sure the files were saved in the correct folder so R could read them correctly.
